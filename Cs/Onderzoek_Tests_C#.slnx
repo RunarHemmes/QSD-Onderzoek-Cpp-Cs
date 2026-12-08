@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="BubbleSort.Test/BubbleSort.Test.csproj" Id="d91540b0-3666-4f2b-9e51-e4462976340e" />
+  <Project Path="BubbleSort/BubbleSort.csproj" Id="dad8308c-40c0-4ea7-81b9-4eaf93172aab" />
+  <Project Path="DFS.Test/DFS.Test.csproj" Id="d9814828-45a7-4afb-80fc-83d9c3064220" />
+  <Project Path="DFS/DFS.csproj" Id="afb2a419-ddbc-453b-b368-a9eaa718539c" />
+  <Project Path="MergeSort.Test/MergeSort.Test.csproj" />
+  <Project Path="Onderzoek_Tests_C#/MergeSort.csproj" />
+</Solution>

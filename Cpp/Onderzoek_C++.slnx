@@ -1,0 +1,12 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="BubbleSort.Test/BubbleSort.Test.vcxproj" Id="559b7626-46d6-43a4-8d1d-1be0ef68caa6" />
+  <Project Path="BubbleSort/BubbleSort.vcxproj" Id="42f7b6c5-0b47-4fb7-838f-f27c8f75ab60" />
+  <Project Path="DFS.Test/DFS.Test.vcxproj" Id="9cf193b3-2e9f-4beb-aa69-60691b9e94b6" />
+  <Project Path="DFS/DFS.vcxproj" Id="2ffb6db9-7397-4945-8629-fdab6f809436" />
+  <Project Path="MergeSort.Test/MergeSort.Test.vcxproj" Id="dc57d20d-571f-47f8-9764-7bcfae9d4486" />
+  <Project Path="MergeSort/MergeSort.vcxproj" Id="0ad1dfe2-f994-4088-9df3-f8c3d945c795" />
+</Solution>
